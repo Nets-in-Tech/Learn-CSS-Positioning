@@ -64,7 +64,12 @@ export function Experimental() {
     const top = style.top || "0";
     const left = style.left || "0";
     
-    
+    return (
+      <div className="text-xs font-mono text-black p-2">
+        Top: {top};<br />
+        Left: {left};
+      </div>
+    );
   };
 
   return (

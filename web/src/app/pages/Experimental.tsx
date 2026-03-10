@@ -9,7 +9,7 @@ import {
   SelectValue,
 } from "../components/ui/select";
 
-type PositionType = "static" | "relative" | "absolute" | "fixed" | "sticky";
+type PositionType = "static" | "relative" | "absolute";
 
 export function Experimental() {
   const navigate = useNavigate();
@@ -26,10 +26,6 @@ export function Experimental() {
         return { ...baseStyle, top: "50px", left: "50px" };
       case "absolute":
         return { ...baseStyle, top: "50px", left: "50px" };
-      case "fixed":
-        return { ...baseStyle, top: "200px", left: "200px" };
-      case "sticky":
-        return { ...baseStyle, top: "50px" };
       default:
         return baseStyle;
     }
@@ -45,10 +41,6 @@ export function Experimental() {
         return { ...baseStyle, top: "30px", left: "30px" };
       case "absolute":
         return { ...baseStyle, top: "30px", left: "30px" };
-      case "fixed":
-        return { ...baseStyle, top: "300px", left: "300px" };
-      case "sticky":
-        return { ...baseStyle, top: "30px" };
       default:
         return baseStyle;
     }
@@ -56,7 +48,7 @@ export function Experimental() {
 
   const getPositionLabel = (position: PositionType, isParent: boolean) => {
     const style = isParent ? getParentStyle(position) : getChildStyle(position);
-    const name= isParent? "parent :":"child : ";
+    const name= isParent? "parent :":"child :";
     if (position === "static") {
       return null;
     }

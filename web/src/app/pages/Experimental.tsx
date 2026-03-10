@@ -56,18 +56,19 @@ export function Experimental() {
 
   const getPositionLabel = (position: PositionType, isParent: boolean) => {
     const style = isParent ? getParentStyle(position) : getChildStyle(position);
-    
+    const name= isParent? "parent :":"child : ";
     if (position === "static") {
       return null;
     }
-
+    
     const top = style.top || "0";
     const left = style.left || "0";
     
     return (
-      <div className="text-xs font-mono text-black p-2">
-        Top: {top};<br />
-        Left: {left};
+      <div className="absolute text-xs font-mono text-black p-2">
+        {name}<br/>
+        {"{ "} Top: {top};<br />
+        Left: {left}; {" }"}
       </div>
     );
   };

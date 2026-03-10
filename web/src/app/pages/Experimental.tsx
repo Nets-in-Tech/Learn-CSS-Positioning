@@ -74,7 +74,7 @@ export function Experimental() {
         </h1>
         <p className="text-xl text-[#6B6B6B]">
           Experiment and read notes that teachs you everything you need to know
-          about css positioning.
+          about css "static, relative and absolute" positioning.
         </p>
       </div>
 
@@ -120,8 +120,6 @@ export function Experimental() {
                 <SelectItem value="static">Static</SelectItem>
                 <SelectItem value="relative">Relative</SelectItem>
                 <SelectItem value="absolute">Absolute</SelectItem>
-                <SelectItem value="fixed">Fixed</SelectItem>
-                <SelectItem value="sticky">Sticky</SelectItem>
               </SelectContent>
             </Select>
           </div>
@@ -142,8 +140,6 @@ export function Experimental() {
                 <SelectItem value="static">Static</SelectItem>
                 <SelectItem value="relative">Relative</SelectItem>
                 <SelectItem value="absolute">Absolute</SelectItem>
-                <SelectItem value="fixed">Fixed</SelectItem>
-                <SelectItem value="sticky">Sticky</SelectItem>
               </SelectContent>
             </Select>
           </div>
